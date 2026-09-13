@@ -12,7 +12,7 @@ if (MPILIB STREQUAL mpi-serial AND NOT compile_threaded)
 endif()
 set(SCC icx)
 set(SCXX icpx)
-set(SFC ifort)
+set(SFC ifx)
 
 if (USE_KOKKOS)
   if (DEBUG)

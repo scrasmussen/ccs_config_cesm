@@ -40,7 +40,7 @@
         <command name="load">cmake/3.31.0</command>
       </modules>
       <modules compiler="intel">
-        <command name="load">intel/2024.2.1</command>
+        <command name="load">intel-oneapi/2024.2.1</command>
         <command name="load">mkl</command>
       </modules>
       <modules compiler="nvhpc">
